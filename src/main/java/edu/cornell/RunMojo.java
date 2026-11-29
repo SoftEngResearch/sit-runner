@@ -150,7 +150,7 @@ public class RunMojo extends CompileMojo {
         super.execute();
         try {
             String junitJar = extractConsoleJar();
-            if (!isolated) {
+            if (!isolated || inlineTestOnly) {
                 int itestResult = blockTestOnly ? 0 : runTests(junitJar, itestBinDir, "inline tests");
                 int btestResult = inlineTestOnly ? 0 : runTests(junitJar, btestBinDir, "block tests");
                 if (itestResult + btestResult != 0) {
