@@ -8,7 +8,7 @@
 
     <groupId>org.gkevin</groupId>
     <artifactId>sit-runner</artifactId>
-    <version>1.0.1-SNAPSHOT</version>
+    <version>1.0.1</version>
     <packaging>maven-plugin</packaging>
 
     <name>sit-runner Maven Plugin</name>
